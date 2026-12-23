@@ -2,6 +2,10 @@
 
 All notable changes to Multistreamer will be documented in this file.
 
+## Unreleased
+
+- Fixed: opening the site no longer deletes the offline copies of other sites hosted at the same address.
+
 ## [v0.38.1] - 2026-09-14
 
 - Fixed compound room settings so imported schedules, weather, incidents, and stats apply immediately and synchronize field by field.
