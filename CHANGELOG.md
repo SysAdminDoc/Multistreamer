@@ -5,6 +5,7 @@ All notable changes to Multistreamer will be documented in this file.
 ## Unreleased
 
 - Fixed: opening the site no longer deletes the offline copies of other sites hosted at the same address.
+- Security: the optional room relay now uses ws 7.5.16, which closes a flaw that let a client use up the server's memory. If you run your own relay, rebuild it to get the update.
 
 ## [v0.38.1] - 2026-09-14
 
